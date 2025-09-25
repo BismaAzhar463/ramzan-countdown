@@ -1,0 +1,121 @@
+* {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      background-image:  url(https://static.vecteezy.com/system/resources/previews/020/687/240/non_2x/ramadan-card-with-mosques-dome-crescent-moon-on-blue-sky-background-vertical-banner-ramadan-night-with-twilight-dusk-sky-for-islamic-religion-eid-al-adha-eid-mubarak-eid-al-fitr-ramadan-kareem-vector.jpg);
+     background-repeat: no-repeat;
+      background-size: cover;
+      color:#C0C0C0; /* Silver */
+      text-align: center;
+    }
+
+    .container {
+      padding-top: 50px;
+      width: 100%;
+      max-width: 800px;
+      padding: 50px 20px 20px;
+      border: 2px solid #C0C0C0;  /* Silver color border */
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05); /* subtle transparent background */
+      box-shadow: 0 0 15px rgba(192, 192, 192, 0.4); /* soft glowing shadow */
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+      color:  #C0C0C0;  /* Silver */
+      text-shadow: 0 0 10px #C0C0C0;
+    }
+
+    .timer {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 25px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.1); /* subtle light background */
+      box-shadow: 0 0 25px rgba(192, 192, 192, 0.6); /* strong silver glow */
+    }
+
+    .time-box {
+      background: rgba(13, 13, 71, 0.6); /* Dark midnight blue transparent */
+      padding: 20px 15px;
+      border-radius: 15px;
+      min-width: 80px;
+      perspective: 1000px;
+      cursor: default;
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        text-shadow: 0 0 10px #C0C0C0, 0 0 20px #A9A9A9, 0 0 30px #A9A9A9;
+      }
+      50% {
+        text-shadow: 0 0 20px #E0E0E0, 0 0 30px #D3D3D3, 0 0 40px #D3D3D3;
+      }
+    }
+
+    .time-box span {
+      display: block;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #E0E0E0; /* Soft Silver */
+      animation: glow 2.5s ease-in-out infinite;
+      backface-visibility: hidden;
+    }
+
+    .time-box small {
+      font-size: 0.9rem;
+      color: #D3D3D3;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 1rem;
+      color: #C0C0C0;
+    }
+
+    footer span {
+      color: #C0C0C0;
+    }
+
+    /* Flip Animation */
+    .flip {
+      animation: flipAnimation 0.6s ease forwards;
+    }
+    @keyframes flipAnimation {
+      0% {
+        transform: rotateX(0deg);
+      }
+      50% {
+        transform: rotateX(-90deg);
+      }
+      100% {
+        transform: rotateX(0deg);
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+      .time-box {
+        min-width: 60px;
+        padding: 15px 10px;
+      }
+      .time-box span {
+        font-size: 1.5rem;
+      }
+      .time-box small {
+        font-size: 0.8rem;
+      }
+    }
